@@ -3,3 +3,5 @@
 - Git & GitHub
 - Travail d'équipe
 - Communication
+- git 
+- python
